@@ -8,17 +8,17 @@ export const travelStatus = {
   advisory: {
     level: "Level 2",
     label: "Exercise increased caution",
-    /** Date printed on the State Department page, not a guessed refresh. */
+    /** Advisories index read November 30, 2026: the Ecuador row prints Level 2, Exercise increased caution, dated 08/18/2026. The country page did not load from this network. */
     asOf: "August 18, 2026",
     href: "https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html",
   },
   volcanoes: {
-    /** Nov 22, 2026 IG-EPN dailies: Reventador surface moderate, internal moderate, both unchanged; Sangay surface moderate, internal low, both unchanged. Cotopaxi monthly of Nov 11 still the latest: surface low and internal low, both trends ascending. Smithsonian week of Nov 12–18 did not list Ecuador. */
+    /** Nov 29, 2026 IG-EPN dailies: Reventador surface moderate, internal moderate, both unchanged; Sangay surface moderate, internal low, both unchanged. Same pairing each day Nov 23–29. Cotopaxi monthly of Nov 11 still the latest on that channel: surface low and internal low, both trends ascending. Smithsonian week of Nov 19–25 did not list Ecuador. */
     label: "Reventador moderate; Sangay moderate; Cotopaxi low",
     href: "https://volcano.si.edu/reports_weekly.cfm",
   },
   longWeekend: {
-    /** The Nov 20–22 bridge has passed. Next rest is local: Monday Dec 7 in the Metropolitan District of Quito only, moved from founding day Sunday Dec 6 (El Universo, Nov 20, 2026, citing the holiday law). The next national rest is Christmas, Friday Dec 25 through Sunday Dec 27. */
+    /** Re-read November 30, 2026. Next rest is still local: Monday Dec 7 in the Metropolitan District of Quito only, moved from founding day Sunday Dec 6 (El Universo, Nov 20, 2026, citing the holiday law). Saturday Dec 5 through Monday Dec 7 is the Quito long weekend. The next national rest is Christmas, Friday Dec 25 through Sunday Dec 27. */
     dates: "Dec 5–7",
     name: "Quito only",
   },

@@ -514,9 +514,70 @@ export const weekends = {
       },
     ],
   },
+  "2026-11-30": {
+    id: "2026-11-30",
+    range: "Dec 4–6",
+    name: "Fiestas de Quito",
+    items: [
+      {
+        headline: "Quitofest Rock",
+        when: "Fri, Dec 4 · from 4:00 p.m.",
+        place: "Ágora, Casa de la Cultura, Quito",
+        line: "Quito Informa lists the rock day from 4:00 p.m. and does not give a price.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Quito Informa",
+        sourceUrl:
+          "https://quitoinforma.quito.gob.ec/2026/11/25/quito-vive-sus-fiestas-la-alegria-la-cultura-y-la-tradicion-se-toman-la-ciudad/",
+      },
+      {
+        headline: "The southern parade",
+        when: "Sat, Dec 5 · from 10:00 a.m.",
+        place: "Av. Teniente Hugo Ortiz, Quito",
+        line: "The Confraternidad Sur parade, on the avenue through the south.",
+        photo: "quito-hill",
+        partner: "gyg-quito",
+        sourceName: "Quito Informa",
+        sourceUrl:
+          "https://quitoinforma.quito.gob.ec/2026/11/25/quito-vive-sus-fiestas-la-alegria-la-cultura-y-la-tradicion-se-toman-la-ciudad/",
+      },
+      {
+        headline: "Founding day on Amazonas",
+        when: "Sun, Dec 6 · from 10:00 a.m.",
+        place: "Av. Amazonas, Quito",
+        line: "The Confraternidad Norte parade, on the day the city counts as its founding.",
+        photo: "amazonas-mariscal",
+        partner: "gyg-quito",
+        sourceName: "Quito Informa",
+        sourceUrl:
+          "https://quitoinforma.quito.gob.ec/2026/11/25/quito-vive-sus-fiestas-la-alegria-la-cultura-y-la-tradicion-se-toman-la-ciudad/",
+      },
+      {
+        headline: "Kay Pacha",
+        when: "Fri, Dec 4 · 5:30 p.m.",
+        place: "Sala Alfonso Carrasco, Cuenca",
+        line: "Six dance groups at the Casa de la Cultura, and the house asks $5.",
+        photo: "calle-larga",
+        partner: "gyg-cuenca",
+        sourceName: "Casa de la Cultura, Azuay",
+        sourceUrl: "https://www.cceazuay.gob.ec/event/festival-kay-pacha-danza-cuenca/",
+      },
+      {
+        headline: "Brilla la Navidad",
+        when: "Fri, Dec 4 · 7:00 p.m.",
+        place: "Teatro Centro de Arte, Guayaquil",
+        line: "The Guayaquil symphony’s Christmas concert, upper seats $10 and lower seats $15.",
+        photo: "santa-ana",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Teatro Centro de Arte",
+        sourceUrl: "https://www.teatrocentrodearte.org/evento/1607-osg-brilla-la-navidad",
+      },
+    ],
+  },
 } as const satisfies Record<string, Weekend>;
 
-export const currentWeekendId = "2026-11-23";
+export const currentWeekendId = "2026-11-30";
 
 export function weekendFor(id: string): Weekend | undefined {
   return weekends[id as keyof typeof weekends];
