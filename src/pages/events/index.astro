@@ -5,7 +5,7 @@ import PhotoCredit from "../../components/PhotoCredit.astro";
 import { festivals } from "../../data/events";
 import { getPhoto } from "../../lib/photos";
 
-const description = "The dates worth planning around in Ecuador: the Day of the Dead, Quito, Cuenca, Carnaval, Holy Week, and Inti Raymi.";
+const description = "The dates worth planning around in Ecuador: the Niño Viajero, Christmas, New Year, Carnaval, Holy Week, and Inti Raymi.";
 const ordered = [...festivals].sort((a, b) => a.nextStart.localeCompare(b.nextStart));
 ---
 
@@ -13,7 +13,7 @@ const ordered = [...festivals].sort((a, b) => a.nextStart.localeCompare(b.nextSt
   <header class="page-title">
     <p class="eyebrow">The calendar</p>
     <h1>Festivals</h1>
-    <p class="dek">Six dates that move the country. The next occurrence is on each page, and the pages stay at the same address.</p>
+    <p class="dek">Nine dates that move the country. The next occurrence is on each page, and the pages stay at the same address.</p>
   </header>
   <section class="band event-index">
     <ul>

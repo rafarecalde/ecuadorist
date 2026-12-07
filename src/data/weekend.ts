@@ -514,9 +514,133 @@ export const weekends = {
       },
     ],
   },
+  "2026-11-30": {
+    id: "2026-11-30",
+    range: "Dec 4–6",
+    name: "Fiestas de Quito",
+    items: [
+      {
+        headline: "Quitofest Rock",
+        when: "Fri, Dec 4 · from 4:00 p.m.",
+        place: "Ágora, Casa de la Cultura, Quito",
+        line: "Quito Informa lists the rock day from 4:00 p.m. and does not give a price.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Quito Informa",
+        sourceUrl:
+          "https://quitoinforma.quito.gob.ec/2026/11/25/quito-vive-sus-fiestas-la-alegria-la-cultura-y-la-tradicion-se-toman-la-ciudad/",
+      },
+      {
+        headline: "The southern parade",
+        when: "Sat, Dec 5 · from 10:00 a.m.",
+        place: "Av. Teniente Hugo Ortiz, Quito",
+        line: "The Confraternidad Sur parade, on the avenue through the south.",
+        photo: "quito-hill",
+        partner: "gyg-quito",
+        sourceName: "Quito Informa",
+        sourceUrl:
+          "https://quitoinforma.quito.gob.ec/2026/11/25/quito-vive-sus-fiestas-la-alegria-la-cultura-y-la-tradicion-se-toman-la-ciudad/",
+      },
+      {
+        headline: "Founding day on Amazonas",
+        when: "Sun, Dec 6 · from 10:00 a.m.",
+        place: "Av. Amazonas, Quito",
+        line: "The Confraternidad Norte parade, on the day the city counts as its founding.",
+        photo: "amazonas-mariscal",
+        partner: "gyg-quito",
+        sourceName: "Quito Informa",
+        sourceUrl:
+          "https://quitoinforma.quito.gob.ec/2026/11/25/quito-vive-sus-fiestas-la-alegria-la-cultura-y-la-tradicion-se-toman-la-ciudad/",
+      },
+      {
+        headline: "Kay Pacha",
+        when: "Fri, Dec 4 · 5:30 p.m.",
+        place: "Sala Alfonso Carrasco, Cuenca",
+        line: "Six dance groups at the Casa de la Cultura, and the house asks $5.",
+        photo: "calle-larga",
+        partner: "gyg-cuenca",
+        sourceName: "Casa de la Cultura, Azuay",
+        sourceUrl: "https://www.cceazuay.gob.ec/event/festival-kay-pacha-danza-cuenca/",
+      },
+      {
+        headline: "Brilla la Navidad",
+        when: "Fri, Dec 4 · 7:00 p.m.",
+        place: "Teatro Centro de Arte, Guayaquil",
+        line: "The Guayaquil symphony’s Christmas concert, upper seats $10 and lower seats $15.",
+        photo: "santa-ana",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Teatro Centro de Arte",
+        sourceUrl: "https://www.teatrocentrodearte.org/evento/1607-osg-brilla-la-navidad",
+      },
+    ],
+  },
+  "2026-12-07": {
+    id: "2026-12-07",
+    range: "Dec 11–13",
+    name: "Christmas week",
+    items: [
+      {
+        headline: "The children’s proclamation",
+        when: "Fri, Dec 11 · from 10:00 a.m.",
+        place: "Cuenca",
+        line: "The pregón before the Niño Viajero on December 24. El Mercurio gives the hour and does not name the square.",
+        photo: "plaza-flores",
+        partner: "gyg-cuenca",
+        sourceName: "El Mercurio",
+        sourceUrl:
+          "https://elmercurio.com.ec/cuenca/2026/11/20/pase-nino-viajero-2026-cuenca-traje-agenda/",
+      },
+      {
+        headline: "La Sonora Dinamita",
+        when: "Fri, Dec 11 · 8:00 p.m.",
+        place: "Casa de la Música, Quito",
+        line: "Noche de las Velitas, with a Colombian jam. Tickets are $35 plus a $1.75 fee.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Casa de la Música",
+        sourceUrl:
+          "https://www.casadelamusica.ec/programacion/noche-de-velitas-la-sonora-dinamita-2026",
+      },
+      {
+        headline: "Concierto de Navidad",
+        when: "Sat, Dec 12 · 7:00 p.m.",
+        place: "Casa de la Música, Quito",
+        line: "Los Pibes Trujillo and a bill of villancicos. Low seats are $40, high seats $30, plus a $1.75 fee.",
+        photo: "quito-basilica",
+        partner: "gyg-quito",
+        sourceName: "Casa de la Música",
+        sourceUrl: "https://www.casadelamusica.ec/programacion/concierto-de-navidad-2026",
+      },
+      {
+        headline: "A Christmas parade in the Guasmo",
+        when: "Sat, Dec 12 · 5:00 p.m.",
+        place: "Abdón Calderón and Cacique Tomalá, Guayaquil",
+        line: "Guayaquil Magia Navideña, a free community parade.",
+        photo: "santa-ana",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl:
+          "https://guayaquil.gob.ec/guayaquil-agenda-navidena-gratuita-desfiles-conciertos-ferias/",
+      },
+      {
+        headline: "Trees go on in the Guasmo",
+        when: "Sun, Dec 13 · 6:00 p.m.",
+        place: "Calles 38 and la G, Guayaquil",
+        line: "A free lighting, at the same hour at the Playita del Guasmo.",
+        photo: "las-penas",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl:
+          "https://guayaquil.gob.ec/guayaquil-agenda-navidena-gratuita-desfiles-conciertos-ferias/",
+      },
+    ],
+  },
 } as const satisfies Record<string, Weekend>;
 
-export const currentWeekendId = "2026-11-23";
+export const currentWeekendId = "2026-12-07";
 
 export function weekendFor(id: string): Weekend | undefined {
   return weekends[id as keyof typeof weekends];
