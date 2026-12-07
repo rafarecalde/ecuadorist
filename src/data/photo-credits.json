@@ -958,5 +958,17 @@
     "width": 1800,
     "height": 736,
     "bytes": 141403
+  },
+  "tandapi": {
+    "file": "tandapi.jpg",
+    "commonsTitle": "File:Tandapi, Mejía.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tandapi,_Mej%C3%ADa.jpg",
+    "author": "David C. S.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "The E20, the Transversal Norte, through Tandapi (Manuel Cornejo Astorga) in Mejía, Pichincha, on the road from Alóag toward Santo Domingo",
+    "width": 1800,
+    "height": 1012,
+    "bytes": 373673
   }
 }

@@ -81,6 +81,7 @@ import tiramisu from "../assets/photos/tiramisu.jpg";
 import duckConfit from "../assets/photos/duck-confit.jpg";
 import mazar from "../assets/photos/mazar.jpg";
 import tortugaBay from "../assets/photos/tortuga-bay.jpg";
+import tandapi from "../assets/photos/tandapi.jpg";
 
 type Credit = {
   sourceUrl: string;
@@ -170,6 +171,7 @@ const files = {
   "duck-confit": duckConfit,
   mazar,
   "tortuga-bay": tortugaBay,
+  tandapi,
 } as const;
 
 const alts: Record<PhotoId, string> = {
@@ -253,6 +255,7 @@ const alts: Record<PhotoId, string> = {
   "duck-confit": "Duck confit with roasted vegetables and a dark sauce",
   mazar: "The Mazar reservoir in the Paute hydroelectric complex, northeastern Azuay",
   "tortuga-bay": "Tortuga Bay on Santa Cruz Island in the Galápagos",
+  tandapi: "The E20 highway through Tandapi, on the road from Alóag toward Santo Domingo",
 };
 
 export type PhotoId = keyof typeof files;

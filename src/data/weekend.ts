@@ -575,9 +575,72 @@ export const weekends = {
       },
     ],
   },
+  "2026-12-07": {
+    id: "2026-12-07",
+    range: "Dec 11–13",
+    name: "Christmas week",
+    items: [
+      {
+        headline: "The children’s proclamation",
+        when: "Fri, Dec 11 · from 10:00 a.m.",
+        place: "Cuenca",
+        line: "The pregón before the Niño Viajero on December 24. El Mercurio gives the hour and does not name the square.",
+        photo: "plaza-flores",
+        partner: "gyg-cuenca",
+        sourceName: "El Mercurio",
+        sourceUrl:
+          "https://elmercurio.com.ec/cuenca/2026/11/20/pase-nino-viajero-2026-cuenca-traje-agenda/",
+      },
+      {
+        headline: "La Sonora Dinamita",
+        when: "Fri, Dec 11 · 8:00 p.m.",
+        place: "Casa de la Música, Quito",
+        line: "Noche de las Velitas, with a Colombian jam. Tickets are $35 plus a $1.75 fee.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Casa de la Música",
+        sourceUrl:
+          "https://www.casadelamusica.ec/programacion/noche-de-velitas-la-sonora-dinamita-2026",
+      },
+      {
+        headline: "Concierto de Navidad",
+        when: "Sat, Dec 12 · 7:00 p.m.",
+        place: "Casa de la Música, Quito",
+        line: "Los Pibes Trujillo and a bill of villancicos. Low seats are $40, high seats $30, plus a $1.75 fee.",
+        photo: "quito-basilica",
+        partner: "gyg-quito",
+        sourceName: "Casa de la Música",
+        sourceUrl: "https://www.casadelamusica.ec/programacion/concierto-de-navidad-2026",
+      },
+      {
+        headline: "A Christmas parade in the Guasmo",
+        when: "Sat, Dec 12 · 5:00 p.m.",
+        place: "Abdón Calderón and Cacique Tomalá, Guayaquil",
+        line: "Guayaquil Magia Navideña, a free community parade.",
+        photo: "santa-ana",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl:
+          "https://guayaquil.gob.ec/guayaquil-agenda-navidena-gratuita-desfiles-conciertos-ferias/",
+      },
+      {
+        headline: "Trees go on in the Guasmo",
+        when: "Sun, Dec 13 · 6:00 p.m.",
+        place: "Calles 38 and la G, Guayaquil",
+        line: "A free lighting, at the same hour at the Playita del Guasmo.",
+        photo: "las-penas",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl:
+          "https://guayaquil.gob.ec/guayaquil-agenda-navidena-gratuita-desfiles-conciertos-ferias/",
+      },
+    ],
+  },
 } as const satisfies Record<string, Weekend>;
 
-export const currentWeekendId = "2026-11-30";
+export const currentWeekendId = "2026-12-07";
 
 export function weekendFor(id: string): Weekend | undefined {
   return weekends[id as keyof typeof weekends];
