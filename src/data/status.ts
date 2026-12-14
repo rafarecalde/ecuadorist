@@ -10,7 +10,7 @@ export const travelStatus = {
     label: "Exercise increased caution",
     /** Unchanged December 14, 2026: Level 2, Exercise increased caution, issued August 18, 2026. */
     asOf: "August 18, 2026",
-    href: "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/ecuador-travel-advisory.html",
+    href: "https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html",
   },
   volcanoes: {
     /** Dec 13, 2026 IG-EPN dailies: Reventador surface moderate, internal moderate; Sangay surface moderate, internal low; trends unchanged. Cotopaxi stays low from the Nov 11 monthly, the latest on that channel. */
