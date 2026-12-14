@@ -638,9 +638,69 @@ export const weekends = {
       },
     ],
   },
+  "2026-12-14": {
+    id: "2026-12-14",
+    range: "Dec 18–20",
+    name: "Christmas music",
+    items: [
+      {
+        headline: "The Nutcracker",
+        when: "Fri, Dec 18 · 7:30 p.m. · Sat, Dec 19 · 6:30 p.m.",
+        place: "Casa de la Música, Quito",
+        line: "The national symphony with Quito Ballet & Dance Company, conducted by Davit Harutyunyan. Tickets are $35 plus a $1.75 fee.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Casa de la Música",
+        sourceUrl: "https://www.casadelamusica.ec/programacion/3funcionelcascanueces2026",
+      },
+      {
+        headline: "Handel’s Messiah",
+        when: "Fri–Sat, Dec 18–19 · 8:00 p.m.",
+        place: "Teatro Carlos Cueva Tamariz, Cuenca",
+        line: "The university orchestra, 40 singers, six dancers, and four guest soloists. No ticket price was published.",
+        photo: "cuenca-cathedral",
+        partner: "gyg-cuenca",
+        sourceName: "CuencaHighLife",
+        sourceUrl:
+          "https://cuencahighlife.com/cuencas-nino-viajero-prepares-for-christmas-events-the-messiah-plays-at-teatro-carlos-cueva-soldiers-dismantle-illegal-cameras-donate-to-el-nino-victims/",
+      },
+      {
+        headline: "A Christmas sale on Tarqui",
+        when: "Fri–Sat, Dec 18–19 · 9:00 a.m. and 2:00 p.m.",
+        place: "EquinoX Galería, Tarqui 9-61, Cuenca",
+        line: "Open until 12:30 and again until 5:00. Eleven artists, free refreshments. The sale runs December 15 through 19.",
+        photo: "calle-larga",
+        partner: "gyg-cuenca",
+        sourceName: "CuencaHighLife",
+        sourceUrl: "https://cuencahighlife.com/share-the-christmas-joy-at-equinox-galeria/",
+      },
+      {
+        headline: "Makers on Guipúzcoa",
+        when: "Sat–Sun, Dec 19–20 · 10:00 a.m.–6:00 p.m.",
+        place: "Calle Guipúzcoa, La Floresta, Quito",
+        line: "A free Christmas fair of artisans and makers.",
+        photo: "plaza-foch",
+        partner: "gyg-quito",
+        sourceName: "Primicias",
+        sourceUrl:
+          "https://www.primicias.ec/entretenimiento/cultura/conciertos-ferias-fiestas-diciembre2026-agenda-quito-ecuador-guayaquil-cuenca-138397/",
+      },
+      {
+        headline: "A Christmas parade on the Malecón",
+        when: "Sun, Dec 20 · 4:00 p.m.",
+        place: "Av. Loja y Malecón, Guayaquil",
+        line: "Guayaquil Magia Navideña, free, toward calle República de Guayaquil. Outdoor plans can move with the rain.",
+        photo: "guayaquil-skyline",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl: "https://guayaquil.gob.ec/guayaquil-agenda-navidena-gratuita-desfiles-conciertos-ferias/",
+      },
+    ],
+  },
 } as const satisfies Record<string, Weekend>;
 
-export const currentWeekendId = "2026-12-07";
+export const currentWeekendId = "2026-12-14";
 
 export function weekendFor(id: string): Weekend | undefined {
   return weekends[id as keyof typeof weekends];
