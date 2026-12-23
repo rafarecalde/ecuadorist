@@ -81,6 +81,7 @@ import tiramisu from "../assets/photos/tiramisu.jpg";
 import duckConfit from "../assets/photos/duck-confit.jpg";
 import mazar from "../assets/photos/mazar.jpg";
 import tortugaBay from "../assets/photos/tortuga-bay.jpg";
+import giantTortoise from "../assets/photos/giant-tortoise.jpg";
 import tandapi from "../assets/photos/tandapi.jpg";
 
 type Credit = {
@@ -171,6 +172,7 @@ const files = {
   "duck-confit": duckConfit,
   mazar,
   "tortuga-bay": tortugaBay,
+  "giant-tortoise": giantTortoise,
   tandapi,
 } as const;
 
@@ -255,6 +257,7 @@ const alts: Record<PhotoId, string> = {
   "duck-confit": "Duck confit with roasted vegetables and a dark sauce",
   mazar: "The Mazar reservoir in the Paute hydroelectric complex, northeastern Azuay",
   "tortuga-bay": "Tortuga Bay on Santa Cruz Island in the Galápagos",
+  "giant-tortoise": "A Galápagos giant tortoise at the Charles Darwin Research Station in Puerto Ayora, Santa Cruz",
   tandapi: "The E20 highway through Tandapi, on the road from Alóag toward Santo Domingo",
 };
 
