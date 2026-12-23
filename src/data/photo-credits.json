@@ -959,6 +959,18 @@
     "height": 736,
     "bytes": 141403
   },
+  "giant-tortoise": {
+    "file": "giant-tortoise.jpg",
+    "commonsTitle": "File:Galapagos tortoise with long neck.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galapagos_tortoise_with_long_neck.jpg",
+    "author": "Victor Gleim",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "description": "A Galápagos giant tortoise at the Charles Darwin Research Station, Puerto Ayora, Santa Cruz, 2017",
+    "width": 1920,
+    "height": 2880,
+    "bytes": 1504457
+  },
   "tandapi": {
     "file": "tandapi.jpg",
     "commonsTitle": "File:Tandapi, Mejía.jpg",

@@ -638,9 +638,132 @@ export const weekends = {
       },
     ],
   },
+  "2026-12-14": {
+    id: "2026-12-14",
+    range: "Dec 18–20",
+    name: "Christmas music",
+    items: [
+      {
+        headline: "The Nutcracker",
+        when: "Fri, Dec 18 · 7:30 p.m. · Sat, Dec 19 · 6:30 p.m.",
+        place: "Casa de la Música, Quito",
+        line: "The national symphony with Quito Ballet & Dance Company, conducted by Davit Harutyunyan. Tickets are $35 plus a $1.75 fee.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Casa de la Música",
+        sourceUrl: "https://www.casadelamusica.ec/programacion/3funcionelcascanueces2026",
+      },
+      {
+        headline: "Handel’s Messiah",
+        when: "Fri–Sat, Dec 18–19 · 8:00 p.m.",
+        place: "Teatro Carlos Cueva Tamariz, Cuenca",
+        line: "The university orchestra, 40 singers, six dancers, and four guest soloists. No ticket price was published.",
+        photo: "cuenca-cathedral",
+        partner: "gyg-cuenca",
+        sourceName: "CuencaHighLife",
+        sourceUrl:
+          "https://cuencahighlife.com/cuencas-nino-viajero-prepares-for-christmas-events-the-messiah-plays-at-teatro-carlos-cueva-soldiers-dismantle-illegal-cameras-donate-to-el-nino-victims/",
+      },
+      {
+        headline: "A Christmas sale on Tarqui",
+        when: "Fri–Sat, Dec 18–19 · 9:00 a.m. and 2:00 p.m.",
+        place: "EquinoX Galería, Tarqui 9-61, Cuenca",
+        line: "Open until 12:30 and again until 5:00. Eleven artists, free refreshments. The sale runs December 15 through 19.",
+        photo: "calle-larga",
+        partner: "gyg-cuenca",
+        sourceName: "CuencaHighLife",
+        sourceUrl: "https://cuencahighlife.com/share-the-christmas-joy-at-equinox-galeria/",
+      },
+      {
+        headline: "Makers on Guipúzcoa",
+        when: "Sat–Sun, Dec 19–20 · 10:00 a.m.–6:00 p.m.",
+        place: "Calle Guipúzcoa, La Floresta, Quito",
+        line: "A free Christmas fair of artisans and makers.",
+        photo: "plaza-foch",
+        partner: "gyg-quito",
+        sourceName: "Primicias",
+        sourceUrl:
+          "https://www.primicias.ec/entretenimiento/cultura/conciertos-ferias-fiestas-diciembre2026-agenda-quito-ecuador-guayaquil-cuenca-138397/",
+      },
+      {
+        headline: "A Christmas parade on the Malecón",
+        when: "Sun, Dec 20 · 4:00 p.m.",
+        place: "Av. Loja y Malecón, Guayaquil",
+        line: "Guayaquil Magia Navideña, free, toward calle República de Guayaquil. Outdoor plans can move with the rain.",
+        photo: "guayaquil-skyline",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl: "https://guayaquil.gob.ec/guayaquil-agenda-navidena-gratuita-desfiles-conciertos-ferias/",
+      },
+    ],
+  },
+  "2026-12-21": {
+    id: "2026-12-21",
+    range: "Dec 24–27",
+    name: "Christmas Weekend",
+    items: [
+      {
+        headline: "Pase del Niño Viajero",
+        when: "Thu, Dec 24 · Morning",
+        place: "Cuenca",
+        line: "Cuenca’s Christmas Eve procession from Parque de San Blas along Calle Bolívar to the Monasterio del Carmen de la Asunción marks 40 years since the image arrived at El Carmen, with costumed children, brass bands, and roughly 100,000 participants.",
+        photo: "cuenca-cathedral-domes",
+        partner: "gyg-cuenca",
+        sourceName: "El Universo",
+        sourceUrl:
+          "https://www.eluniverso.com/comunidad/ecuador/con-villancicos-y-una-procesion-cuenca-abre-las-actividades-del-pase-del-nino-viajero-nota/",
+      },
+      {
+        headline: "Nativity exhibition at La Compañía de Jesús",
+        when: "Fri, Dec 25 · 10:00 a.m.–4:00 p.m.",
+        place: "Quito",
+        line: "The Compañía de Jesús stays open on Christmas Day with an Italian-tradition nativity and a Quito School scene, $3 general, and the exhibition continues through January 6.",
+        photo: "santo-domingo",
+        partner: "gyg-quito",
+        sourceName: "Ecuador Chequea",
+        sourceUrl:
+          "https://ecuadorchequea.com/navidad-en-quito-lectura-pesebres-aves-y-humor-en-la-agenda-cultural-del-20-al-26-de-diciembre/",
+      },
+      {
+        headline: "Carrera de Viudas en Tacones",
+        when: "Sat, Dec 26 · 8:00 a.m.–12:00 p.m.",
+        place: "Quito",
+        line: "Parque Urbano Cumandá hosts a costumed dance warm-up and Quito’s third annual year-end Widows in Heels race.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "Ecuador Chequea",
+        sourceUrl:
+          "https://ecuadorchequea.com/navidad-en-quito-lectura-pesebres-aves-y-humor-en-la-agenda-cultural-del-20-al-26-de-diciembre/",
+      },
+      {
+        headline: "Ruta de los Monigotes Gigantes",
+        when: "Thu–Sun, Dec 24–27 · All day",
+        place: "Guayaquil",
+        line: "Nineteen papier-mâché figures over 5.5 meters tall line southwest Guayaquil corners, including Ayacucho and la 16, La 15 and Alcedo, and Capitán Nájera and la 16, with street food and photo stops.",
+        photo: "malecon",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Primicias",
+        sourceUrl:
+          "https://www.primicias.ec/guayaquil/ruta-monigotes-gigantes-ano-viejo-tradicion-turismo-artesanos-139214/",
+      },
+      {
+        headline: "Christmas lights after dusk",
+        when: "Thu–Sun, Dec 24–27 · From 6:30 p.m.",
+        place: "Quito, Cuenca & Guayaquil",
+        line: "Walk El Panecillo’s 38-meter nativity in Quito from 6:30 p.m., Cuenca’s solar-powered 35.5-meter tree in Plaza de San Francisco from 6:45 p.m. to 12:45 a.m., or Guayaquil’s 23-meter tree at La Rotonda on Malecón 2000.",
+        photo: "quito-panecillo",
+        partner: "gyg-quito",
+        sourceName: "Primicias",
+        sourceUrl:
+          "https://www.primicias.ec/sociedad/iluminaciones-navidenas-adornos-circuitos-2026-paseos-quito-guayaquil-cuenca-139877/",
+      },
+    ],
+  },
 } as const satisfies Record<string, Weekend>;
 
-export const currentWeekendId = "2026-12-07";
+export const currentWeekendId = "2026-12-21";
 
 export function weekendFor(id: string): Weekend | undefined {
   return weekends[id as keyof typeof weekends];
