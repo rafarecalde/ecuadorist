@@ -761,9 +761,72 @@ export const weekends = {
       },
     ],
   },
+  "2026-12-28": {
+    id: "2026-12-28",
+    range: "Dec 31–Jan 3",
+    name: "New Year weekend",
+    items: [
+      {
+        headline: "Viudas in heels, Quito",
+        when: "Thu, Dec 31 · 10:00 a.m.",
+        place: "Parque Bicentenario, Quito",
+        line: "A one-kilometer widows’ race in heels, $1 to enter, with prizes up to $500. Heels of at least five centimeters, a wig, and widow’s dress are required.",
+        photo: "quito-night",
+        partner: "gyg-quito",
+        sourceName: "El Telégrafo",
+        sourceUrl:
+          "https://www.eltelegrafo.com.ec/noticias/nacionales/210/carrera-de-viudas-2026-en-quito-guayaquil-y-cuenca-tendra-premios-de-hasta-500-dolares",
+      },
+      {
+        headline: "Viudas Run on Avenida Loja",
+        when: "Thu, Dec 31 · From 1:00 p.m.",
+        place: "Avenida Loja, Cuenca",
+        line: "Cuenca’s second Viudas Run, 500 meters, free to enter, with prizes for the first five finishers.",
+        photo: "calle-larga",
+        partner: "gyg-cuenca",
+        sourceName: "El Telégrafo",
+        sourceUrl:
+          "https://www.eltelegrafo.com.ec/noticias/nacionales/210/carrera-de-viudas-2026-en-quito-guayaquil-y-cuenca-tendra-premios-de-hasta-500-dolares",
+      },
+      {
+        headline: "Giant monigotes in the southwest",
+        when: "Daily through Sat, Jan 16 · Daytime",
+        place: "Southwest Guayaquil",
+        line: "The city’s Ruta de los Monigotes Gigantes fills 20 points, including a five-meter encebollado figure at Décima and Ayacucho, and stays up through January 16.",
+        photo: "malecon",
+        partnerHref: viatorUrl("searchResults/all", { text: "Guayaquil" }),
+        partnerLabel: "Guayaquil on Viator",
+        sourceName: "Alcaldía de Guayaquil",
+        sourceUrl:
+          "https://guayaquil.gob.ec/figuras-cine-television-galeria-arte-popular-suroeste-guayaquil/",
+      },
+      {
+        headline: "The Panecillo nativity after dusk",
+        when: "Nightly through Wed, Jan 6 · 6:30–10:30 p.m.",
+        place: "El Panecillo, Quito",
+        line: "The giant nativity, with figures up to 38 meters, stays lit from 6:30 to 10:30 p.m. through January 6.",
+        photo: "quito-panecillo",
+        partner: "gyg-quito",
+        sourceName: "El Hoy",
+        sourceUrl:
+          "https://www.elhoy.com/sociedad/el-pesebre-el-panecillo-ilumina-quito-navidad-y-mantiene-viva-una-tradicion-21-anos-n5330297",
+      },
+      {
+        headline: "Cuenca’s tree, without fireworks",
+        when: "Nightly through Wed, Jan 6 · 6:45 p.m.–12:45 a.m.",
+        place: "Plaza de San Francisco, Cuenca",
+        line: "The 35.3-meter tree is lit from 6:45 p.m. to 12:45 a.m. through January 6, and sparklers and fireworks are banned in the historic center.",
+        photo: "cuenca-cathedral-domes",
+        partner: "gyg-cuenca",
+        sourceName: "El Comercio",
+        sourceUrl:
+          "https://www.elcomercio.com/actualidad/ecuador/cuenca-anuncia-prohibicion-pirotecnia-conato-incendio-arbol-navidad/",
+      },
+    ],
+  },
 } as const satisfies Record<string, Weekend>;
 
-export const currentWeekendId = "2026-12-21";
+export const currentWeekendId = "2026-12-28";
 
 export function weekendFor(id: string): Weekend | undefined {
   return weekends[id as keyof typeof weekends];

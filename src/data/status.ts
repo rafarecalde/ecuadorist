@@ -8,19 +8,19 @@ export const travelStatus = {
   advisory: {
     level: "Level 2",
     label: "Exercise increased caution",
-    /** Checked December 21, 2026. Advisories index still prints Ecuador as Level 2, Exercise increased caution, dated 08/18/2026. The country page did not load from this network. The U.S. Embassy issued a December 16 Weather Alert on continuing El Niño impacts, citing Ecuador’s December 13 90-day national emergency. No new security-level change. */
+    /** Checked December 28, 2026. The advisories index still prints Ecuador as Level 2, Exercise increased caution, dated 08/18/2026. The U.S. Embassy homepage still shows the same Level 2 line. The December 16 Weather Alert on El Niño remains the latest embassy weather notice found. No new security-level change. */
     asOf: "August 18, 2026",
     href: "https://travel.state.gov/en/international-travel/travel-advisories/ecuador.html",
   },
   volcanoes: {
-    /** Smithsonian GVP week of December 10–16, 2026: Reventador continued eruptive activity with 61–103 daily explosions, ash-and-gas plumes, and pyroclastic flows, alert Orange; Sangay continued moderate activity with 5–20 daily explosions, alert Yellow. Cotopaxi is not on that weekly list and stays low. */
+    /** Smithsonian GVP weekly report for December 17–23, 2026 listed 14 volcanoes and did not include Reventador, Sangay, or Cotopaxi. The last GVP narratives remain the week of December 10–16: Reventador continuing eruptive activity, alert Orange; Sangay moderate activity, alert Yellow. IG-EPN daily reports through December 27: Reventador surface moderate, internal moderate; Sangay surface moderate, internal low; trends unchanged. Cotopaxi stays low. */
     label: "Reventador moderate; Sangay moderate; Cotopaxi low",
     href: "https://volcano.si.edu/reports_weekly.cfm",
   },
   longWeekend: {
-    /** Re-read December 7, 2026. Quito’s local Monday is today, moved from founding day Sunday Dec 6, and it is not national (Primicias, Dec 1; El Diario, Dec 2). The next national rest is Christmas, Friday Dec 25 through Sunday Dec 27. Dec 24 and Dec 31 are not mandatory rest days. The next national rest after Christmas is New Year, Friday Jan 1, 2027, which the labor code does not move. */
-    dates: "Dec 25–27",
-    name: "Christmas",
+    /** El Universo, December 23, 2026, citing the Viceministerio de Turismo calendar: New Year is Friday, January 1, 2027, and the date does not move. December 31 is not a mandatory rest day, so the break is Friday through Sunday, January 1–3. The next national rest after that is Carnaval, Monday and Tuesday, February 8–9. */
+    dates: "Jan 1–3",
+    name: "New Year",
   },
   currency: "US dollar",
 } as const;
